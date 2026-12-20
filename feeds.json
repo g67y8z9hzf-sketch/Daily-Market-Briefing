@@ -1,0 +1,36 @@
+{
+  "lookback_hours": 26,
+  "max_candidates": 60,
+  "sources": [
+    {
+      "name": "Federal Reserve Press",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "section": "macro",
+      "kind": "rss"
+    },
+    {
+      "name": "ECB Press",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "section": "macro",
+      "kind": "rss"
+    },
+    {
+      "name": "BIS Central Banker Speeches",
+      "url": "https://www.bis.org/doclist/cbspeeches.rss",
+      "section": "secserv",
+      "kind": "rss"
+    },
+    {
+      "name": "arXiv Quantitative Finance",
+      "url": "https://rss.arxiv.org/rss/q-fin",
+      "section": "research",
+      "kind": "rss"
+    },
+    {
+      "name": "Bank Negara Malaysia (check)",
+      "url": "https://www.bnm.gov.my/pr",
+      "section": "malaysia",
+      "kind": "html_check"
+    }
+  ]
+}

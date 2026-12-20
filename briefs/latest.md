@@ -1,5 +1,5 @@
 # Morning Securities & Macro Brief
-_Generated (UTC): 2026-12-20 04:41_
+_Generated (UTC): 2026-12-20 05:07_
 _Status: LLM unavailable or rate-limited; sections left blank._
 
 ## Securities Services Priority (Max 1)
